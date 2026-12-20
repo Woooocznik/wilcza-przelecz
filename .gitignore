@@ -1,0 +1,7 @@
+# Publiczne repozytorium wydań. Kod Godota, narzędzia, klucze podpisu,
+# archiwa źródeł, zapisy, rozmowy i pliki gry pozostają na Macu.
+# Paczki Windows i macOS trafiają tylko do załączników GitHub Releases.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
