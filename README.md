@@ -4,9 +4,11 @@
 
 [**Pobierz najnowszą wersję**](https://github.com/Woooocznik/wilcza-przelecz/releases/latest) · [Historia zmian](CHANGELOG.md) · [Zgłoś błąd](https://github.com/Woooocznik/wilcza-przelecz/issues/new)
 
-## 0.8.5 — Ludzie, których pamiętamy
+## 0.8.6 — Szyk i rynsztunek
 
-Wybierz człowieka, którego zapamięta następna kompania. Jeśli wyprawa dotrwa do 15. dnia, po jej zakończeniu możesz wpisać do Księgi jedną osobę, także poległą. O nominacji decydują czyny. Sprawdź je na karcie kandydata. Możesz też pominąć wpis. Porzucenie wyprawy zamyka tę możliwość.
+Na małej mapie przed bitwą przeciągnij numer najemnika na drugą osobę, żeby zamienić ich miejscami. Możesz też wybrać wolne podświetlone pole. **Esc** anuluje ruch. Kliknij wyposażenie albo wciśnij **K**, aby otworzyć Kompanię. Ze zwiadu wrócisz do tego samego podglądu.
+
+Przy porównaniu przedmiotów ze skrzyni po lewej zobaczysz używany sprzęt, po prawej ten pod kursorem. Skróty **1–6** wybierają żywych najemników w kolejności widocznej na liście.
 
 ## Jak zacząć
 
@@ -25,10 +27,12 @@ Wydania testowe mogą wywołać ostrzeżenie systemu. Instalator Windows nie ma 
 ## Pierwsza wyprawa
 
 1. Załóż sztandar. Podczas napadu kliknij Mistrza Ostrza na złotym polu lub naciśnij **1**. Wskazówki znajdziesz pod portretami po prawej.
-2. Dobierz ludzi i wybierz kapitana. Przy bramie wybierz zlecenie. Strzałkami zmień kolejność w szyku. Czerwone liczby pokazują, kto zaczyna najbliżej wroga. **C** otwiera Kodeks, **I** pokazuje stan postaci, a **Enter** kończy turę.
+2. Dobierz ludzi i wybierz kapitana. Przy bramie wybierz zlecenie. Ustaw szyk na mapie lub strzałkami. Czerwone liczby pokazują, kto zaczyna najbliżej wroga. **C** otwiera Kodeks, **I** pokazuje stan postaci, a **Enter** kończy turę.
 3. **F** włącza ostrożny ruch. Na lewej krawędzi **B** ewakuuje wybraną osobę za 0 PA do końca dnia.
 4. Po walce sprawdź zasługi i koszty, a następnie zajrzyj do Wilczego Grodu. U cyrulika opatrz rannych, u płatnerza napraw sprzęt, w karczmie poszukaj zastępstwa. Przed kolejnym dniem sprawdź zapas jedzenia.
 5. Po polowaniu wybierz jedno z trzech trofeów. Po ostatnim polowaniu kończy się werbunek. W Kronice zwycięskiej wyprawy możesz ponownie stawić czoła ostatniemu bossowi z wybranym trofeum, bez zmiany wyniku.
+
+Po zakończeniu wyprawy od dnia 15 możesz wpisać do Księgi Legend jedną zasłużoną osobę, także poległą. Porzucenie kampanii wyklucza wpis.
 
 ## Aktualizacje
 
@@ -36,9 +40,9 @@ Od **0.8.4** gra przy starcie sprawdza na GitHubie dostępność nowego wydania 
 
 Gra weryfikuje podpis opisu wydania i sumę kontrolną pliku. Na Macu instaluje nową aplikację obok obecnej i aktualizuje skrót „Zagraj w Wilczą Przełęcz”. Na Windows uruchamia instalator na koncie gracza i dodaje nowy skrót w menu Start. Dotyczy to także aktualizacji z ZIP. Aby pozostać przy wersji przenośnej, pobierz kolejny ZIP i rozpakuj go osobno.
 
-**Masz 0.8.4?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
+**Masz 0.8.4 lub 0.8.5?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
 
-Gra wczytuje zapisy z 0.8.3 i 0.8.4, w tym zapisane legendy. Przed pierwszym zapisem zachowuje kopię poprzedniego pliku w podfolderze `archiwum`. Starsze kampanie dokończ w ich własnym wydaniu. Jeśli otworzysz jedną wyprawę w dwóch oknach, w razie konfliktu wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
+Gra wczytuje zapisy od 0.8.3, w tym legendy. Przy pierwszej zmianie pliku z 0.8.3 lub 0.8.4 zachowuje kopię w podfolderze `archiwum`. Starsze kampanie dokończ w ich własnym wydaniu. Jeśli otworzysz jedną wyprawę w dwóch oknach, w razie konfliktu wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
 
 ## Zgłoszenie błędu
 
