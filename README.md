@@ -4,6 +4,10 @@
 
 [**Pobierz najnowszą wersję**](https://github.com/Woooocznik/wilcza-przelecz/releases/latest) · [Historia zmian](CHANGELOG.md) · [Zgłoś błąd](https://github.com/Woooocznik/wilcza-przelecz/issues/new)
 
+## 0.8.5 — Ludzie, których pamiętamy
+
+Wybierz człowieka, którego zapamięta następna kompania. Jeśli wyprawa dotrwa do 15. dnia, po jej zakończeniu możesz wpisać do Księgi jedną osobę, także poległą. O nominacji decydują czyny. Sprawdź je na karcie kandydata. Możesz też pominąć wpis. Porzucenie wyprawy zamyka tę możliwość.
+
 ## Jak zacząć
 
 W sekcji **Assets** na stronie wydania wybierz jeden plik.
@@ -21,9 +25,10 @@ Wydania testowe mogą wywołać ostrzeżenie systemu. Instalator Windows nie ma 
 ## Pierwsza wyprawa
 
 1. Załóż sztandar. Podczas napadu kliknij Mistrza Ostrza na złotym polu lub naciśnij **1**. Wskazówki znajdziesz pod portretami po prawej.
-2. Dobierz ludzi i wybierz kapitana. W bitwie pilnuj punktów akcji i reakcji przeciwników. **C** otwiera Kodeks, **I** pokazuje stan postaci, a **Enter** kończy turę.
-3. Po walce zajrzyj do Wilczego Grodu. U cyrulika opatrz rannych, u płatnerza napraw sprzęt, w karczmie poszukaj zastępstwa. Przed kolejnym dniem sprawdź zapas jedzenia.
-4. Po udanym polowaniu wybierz jedno z trzech trofeów. Nawet jeśli kompania polegnie, jej sztandar zachowa część postępów.
+2. Dobierz ludzi i wybierz kapitana. Przy bramie wybierz zlecenie. Strzałkami zmień kolejność w szyku. Czerwone liczby pokazują, kto zaczyna najbliżej wroga. **C** otwiera Kodeks, **I** pokazuje stan postaci, a **Enter** kończy turę.
+3. **F** włącza ostrożny ruch. Na lewej krawędzi **B** ewakuuje wybraną osobę za 0 PA do końca dnia.
+4. Po walce sprawdź zasługi i koszty, a następnie zajrzyj do Wilczego Grodu. U cyrulika opatrz rannych, u płatnerza napraw sprzęt, w karczmie poszukaj zastępstwa. Przed kolejnym dniem sprawdź zapas jedzenia.
+5. Po polowaniu wybierz jedno z trzech trofeów. Po ostatnim polowaniu kończy się werbunek. W Kronice zwycięskiej wyprawy możesz ponownie stawić czoła ostatniemu bossowi z wybranym trofeum, bez zmiany wyniku.
 
 ## Aktualizacje
 
@@ -31,7 +36,9 @@ Od **0.8.4** gra przy starcie sprawdza na GitHubie dostępność nowego wydania 
 
 Gra weryfikuje podpis opisu wydania i sumę kontrolną pliku. Na Macu instaluje nową aplikację obok obecnej i aktualizuje skrót „Zagraj w Wilczą Przełęcz”. Na Windows uruchamia instalator na koncie gracza i dodaje nowy skrót w menu Start. Dotyczy to także aktualizacji z ZIP. Aby pozostać przy wersji przenośnej, pobierz kolejny ZIP i rozpakuj go osobno.
 
-**Masz wcześniejsze wydanie?** Pobierz wersję 0.8.4 lub nowszą ręcznie jeden raz. Wersja 0.8.4 korzysta z tych samych zapisów co 0.8.3. Zachowaj starszą aplikację do dokończenia wcześniejszych kampanii. Nie uruchamiaj tej samej wyprawy w dwóch oknach.
+**Masz 0.8.4?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
+
+Gra wczytuje zapisy z 0.8.3 i 0.8.4, w tym zapisane legendy. Przed pierwszym zapisem zachowuje kopię poprzedniego pliku w podfolderze `archiwum`. Starsze kampanie dokończ w ich własnym wydaniu. Jeśli otworzysz jedną wyprawę w dwóch oknach, w razie konfliktu wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
 
 ## Zgłoszenie błędu
 
