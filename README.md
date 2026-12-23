@@ -4,7 +4,13 @@
 
 [**Pobierz najnowszą wersję**](https://github.com/Woooocznik/wilcza-przelecz/releases/latest) · [Historia zmian](CHANGELOG.md) · [Zgłoś błąd](https://github.com/Woooocznik/wilcza-przelecz/issues/new)
 
-## 0.8.6 — Szyk i rynsztunek
+## 0.8.7 — O krok przed śmiercią
+
+Wilk rusza się przed twoim włócznikiem. Zostały 2 PA. Możesz postawić **Osłonę** i przetrwać cios albo wybrać **Przyczaj się**. Najemnik skończy turę, straci niewydane PA i zyska Zryw. Sprawdź w prognozie, czy w następnej rundzie zdąży przygotować włócznię.
+
+Kolejka po prawej obejmuje obie strony. **Enter** kończy tylko turę aktywnej osoby. Wskaż wiersz, aby znaleźć ją na planszy. **1–4** i **Tab** służą do oglądania. Kliknij ostatnią akcję u dołu ekranu, aby sprawdzić rzuty, blok i obrażenia. Dziennik ostatniego starcia otworzysz też z raportu.
+
+## Szyk i rynsztunek
 
 Na małej mapie przed bitwą przeciągnij numer najemnika na drugą osobę, żeby zamienić ich miejscami. Możesz też wybrać wolne podświetlone pole. **Esc** anuluje ruch. Kliknij wyposażenie albo wciśnij **K**, aby otworzyć Kompanię. Ze zwiadu wrócisz do tego samego podglądu.
 
@@ -27,7 +33,7 @@ Wydania testowe mogą wywołać ostrzeżenie systemu. Instalator Windows nie ma 
 ## Pierwsza wyprawa
 
 1. Załóż sztandar. Podczas napadu kliknij Mistrza Ostrza na złotym polu lub naciśnij **1**. Wskazówki znajdziesz pod portretami po prawej.
-2. Dobierz ludzi i wybierz kapitana. Przy bramie wybierz zlecenie. Ustaw szyk na mapie lub strzałkami. Czerwone liczby pokazują, kto zaczyna najbliżej wroga. **C** otwiera Kodeks, **I** pokazuje stan postaci, a **Enter** kończy turę.
+2. Dobierz ludzi i wybierz kapitana. Przy bramie wybierz zlecenie. Ustaw szyk na mapie lub strzałkami. Czerwone liczby pokazują, kto zaczyna najbliżej wroga. **C** otwiera Kodeks, **I** pokazuje stan postaci, a **Enter** kończy turę aktywnego najemnika.
 3. **F** włącza ostrożny ruch. Na lewej krawędzi **B** ewakuuje wybraną osobę za 0 PA do końca dnia.
 4. Po walce sprawdź zasługi i koszty, a następnie zajrzyj do Wilczego Grodu. U cyrulika opatrz rannych, u płatnerza napraw sprzęt, w karczmie poszukaj zastępstwa. Przed kolejnym dniem sprawdź zapas jedzenia.
 5. Po polowaniu wybierz jedno z trzech trofeów. Po ostatnim polowaniu kończy się werbunek. W Kronice zwycięskiej wyprawy możesz ponownie stawić czoła ostatniemu bossowi z wybranym trofeum, bez zmiany wyniku.
@@ -40,7 +46,7 @@ Od **0.8.4** gra przy starcie sprawdza na GitHubie dostępność nowego wydania 
 
 Gra weryfikuje podpis opisu wydania i sumę kontrolną pliku. Na Macu instaluje nową aplikację obok obecnej i aktualizuje skrót „Zagraj w Wilczą Przełęcz”. Na Windows uruchamia instalator na koncie gracza i dodaje nowy skrót w menu Start. Dotyczy to także aktualizacji z ZIP. Aby pozostać przy wersji przenośnej, pobierz kolejny ZIP i rozpakuj go osobno.
 
-**Masz 0.8.4 lub 0.8.5?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
+**Masz wersję od 0.8.4 do 0.8.6?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
 
 Gra wczytuje zapisy od 0.8.3, w tym legendy. Przy pierwszej zmianie pliku z 0.8.3 lub 0.8.4 zachowuje kopię w podfolderze `archiwum`. Starsze kampanie dokończ w ich własnym wydaniu. Jeśli otworzysz jedną wyprawę w dwóch oknach, w razie konfliktu wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
 

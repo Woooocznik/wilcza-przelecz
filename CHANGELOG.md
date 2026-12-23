@@ -1,5 +1,9 @@
 # Historia wydań
 
+## 0.8.7 — O krok przed śmiercią
+
+Najemnicy i wrogowie działają w jednej kolejce. Enter kończy turę jednej osoby. Wydaj 2 PA na „Przyczaj się”, by wyprzedzić rywala w następnej rundzie. Sprawdź prognozę i dziennik ciosów. Zmieniliśmy sprzęt, polowania i koszty wyprawy. Zapisy od 0.8.3 działają nadal.
+
 ## 0.8.6 — Szyk i rynsztunek
 
 Przeciągaj najemników na mapie szyku. Przed bitwą kliknij sprzęt lub wciśnij K, by zmienić wyposażenie. Porównanie pokazuje cechy obu przedmiotów obok siebie. Polegli zostają w Kronice. W Łapie Szulera na poziomach I–V częściej trafiają się trójki.
