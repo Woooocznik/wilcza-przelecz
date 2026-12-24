@@ -1,5 +1,9 @@
 # Historia wydań
 
+## 0.8.8 — Cena ruchu
+
+Szyk ostrzega przed szybszymi wrogami. Prognoza, ceny akcji i dziennik lepiej pokazują skutki decyzji. Masz czas przerwać klątwę Dobromira. Oszczep celniej trafia z bliska. Poprawiliśmy nagrody, werbunek i finał wyprawy. Gra wczyta zapisy od 0.8.3 i zachowa starsze pliki.
+
 ## 0.8.7 — O krok przed śmiercią
 
 Najemnicy i wrogowie działają w jednej kolejce. Enter kończy turę jednej osoby. Wydaj 2 PA na „Przyczaj się”, by wyprzedzić rywala w następnej rundzie. Sprawdź prognozę i dziennik ciosów. Zmieniliśmy sprzęt, polowania i koszty wyprawy. Zapisy od 0.8.3 działają nadal.
