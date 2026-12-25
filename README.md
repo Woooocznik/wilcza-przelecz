@@ -4,11 +4,13 @@
 
 [**Pobierz najnowszą wersję**](https://github.com/Woooocznik/wilcza-przelecz/releases/latest) · [Historia zmian](CHANGELOG.md) · [Zgłoś błąd](https://github.com/Woooocznik/wilcza-przelecz/issues/new)
 
-## 0.8.9 — Sztuka wojny
+## 0.8.10 — W zwarciu
 
-Masz 6 PA. Po wejściu w błoto zostaną 3. Zwykły atak wciąż dosięgnie wroga, ale na „Za tarczą” zabraknie 1 PA. Wskaż pole, żeby to zobaczyć. Możesz też zacząć od techniki. Najedź na jej ikonę, a plansza pokaże, skąd użyjesz jej jeszcze w tej turze.
+Dwóch najemników stoi obok bandyty. Pierwszy odchodzi, a bandyta chybia. Drugi może już minąć go bez ciosu. Bandyta zużył swoją reakcję na tę rundę. Tak samo reagują twoi ludzie, gdy odchodzi wróg.
 
-- **O** przełącza na obejście, jeśli istnieje bezpieczniejsza droga w zasięgu. **F** pozwala przejść ostrożnie bez reakcji wrogów. Kliknięcie zatwierdza ruch.
+Wskaż pole, żeby sprawdzić, kto może uderzyć po drodze i jaką ma szansę trafić. Zobaczysz też, ile PA zostanie po ruchu i które techniki będą dostępne.
+
+- **O** przełącza na bezpieczniejszą trasę, jeśli taka droga jest w zasięgu. Kliknięcie zatwierdza ruch. Usunęliśmy Ostrożny ruch pod **F**.
 - **Z** otwiera wybór sąsiada dla najemnika z talentem **Zmiana warty**. Zamiana kosztuje 3 PA raz na turę. Partner zachowuje swoje PA i miejsce w kolejce.
 - **Rany** wpływają na celność, unik albo pierwszy krok. Pełne leczenie usuwa uraz.
 - **Śmierć dowódcy** może wywołać panikę wśród pobliskich wrogów. Wskaż przywódcę na planszy, by sprawdzić, ilu ludzi jest w zasięgu.
@@ -43,7 +45,7 @@ Wydania testowe mogą wywołać ostrzeżenie systemu. Instalator Windows nie ma 
 
 1. Załóż sztandar. Podczas napadu kliknij Mistrza Ostrza na złotym polu lub naciśnij **1**. Wskazówki znajdziesz pod portretami po prawej.
 2. Dobierz ludzi i wybierz kapitana. Przy bramie wybierz zlecenie. Ustaw szyk na mapie lub strzałkami. Czerwone liczby pokazują, kto zaczyna najbliżej wroga. **C** otwiera Kodeks, **I** pokazuje stan postaci, a **Enter** kończy turę aktywnego najemnika.
-3. **F** włącza ostrożny ruch. Na lewej krawędzi **B** ewakuuje wybraną osobę za 0 PA do końca dnia.
+3. Na lewej krawędzi **B** ewakuuje wybraną osobę za 0 PA do końca dnia.
 4. Po walce sprawdź zasługi i koszty, a następnie zajrzyj do Wilczego Grodu. U cyrulika opatrz rannych, u płatnerza napraw sprzęt, w karczmie poszukaj zastępstwa. Przed kolejnym dniem sprawdź zapas jedzenia.
 5. Po polowaniu wybierz jedno z trzech trofeów. Po ostatnim polowaniu kończy się werbunek. W Kronice zwycięskiej wyprawy możesz ponownie stawić czoła ostatniemu bossowi z wybranym trofeum, bez zmiany wyniku.
 
@@ -55,9 +57,9 @@ Od **0.8.4** gra przy starcie sprawdza na GitHubie dostępność nowego wydania 
 
 Gra weryfikuje podpis opisu wydania i sumę kontrolną pliku. Na Macu instaluje nową aplikację obok obecnej i aktualizuje skrót „Zagraj w Wilczą Przełęcz”. Na Windows uruchamia instalator na koncie gracza i dodaje nowy skrót w menu Start. Dotyczy to także aktualizacji z ZIP. Aby pozostać przy wersji przenośnej, pobierz kolejny ZIP i rozpakuj go osobno.
 
-**Masz wersję od 0.8.4 do 0.8.8?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
+**Masz wersję od 0.8.4 do 0.8.9?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
 
-Gra wczytuje wyprawy i legendy od 0.8.3. Od pierwszego zapisu w 0.8.9 dalsza gra toczy się w osobnym pliku. Poprzednia wersja zachowuje stan sprzed aktualizacji. Późniejsze decyzje w obu kopiach nie łączą się. Przy konflikcie dwóch okien tej samej wersji wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
+Gra wczytuje wyprawy i legendy od 0.8.3. Od pierwszego zapisu w 0.8.10 dalsza gra toczy się w osobnym pliku. Poprzednia wersja zachowuje stan sprzed aktualizacji. Późniejsze decyzje w obu kopiach nie łączą się. Przy konflikcie dwóch okien tej samej wersji wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
 
 ## Zgłoszenie błędu
 

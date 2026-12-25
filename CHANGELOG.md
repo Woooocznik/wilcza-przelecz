@@ -1,5 +1,9 @@
 # Historia wydań
 
+## 0.8.10 — W zwarciu
+
+Odejście ze zwarcia prowokuje atak okazyjny. Nawet chybiony cios zużywa reakcję. Zasada działa po obu stronach. Usunęliśmy Ostrożny ruch (F). Wskaż trasę, by poznać szansę trafienia. Poprawiliśmy podgląd PA, morale i działanie ran. Gra wczyta zapisy od 0.8.3.
+
 ## 0.8.9 — Sztuka wojny
 
 Wskaż pole, by sprawdzić pozostałe PA i dostępne techniki. Klawisz O pokaże obejście zagrożenia. Talent Zmiana warty pozwala zamienić się z sąsiadem za 3 PA. Mocny cios może zranić rękę, nogę lub głowę. Śmierć dowódcy może złamać morale wrogów. Działają zapisy od 0.8.3.
