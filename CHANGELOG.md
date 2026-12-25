@@ -1,5 +1,9 @@
 # Historia wydań
 
+## 0.8.9 — Sztuka wojny
+
+Wskaż pole, by sprawdzić pozostałe PA i dostępne techniki. Klawisz O pokaże obejście zagrożenia. Talent Zmiana warty pozwala zamienić się z sąsiadem za 3 PA. Mocny cios może zranić rękę, nogę lub głowę. Śmierć dowódcy może złamać morale wrogów. Działają zapisy od 0.8.3.
+
 ## 0.8.8 — Cena ruchu
 
 Szyk ostrzega przed szybszymi wrogami. Prognoza, ceny akcji i dziennik lepiej pokazują skutki decyzji. Masz czas przerwać klątwę Dobromira. Oszczep celniej trafia z bliska. Poprawiliśmy nagrody, werbunek i finał wyprawy. Gra wczyta zapisy od 0.8.3 i zachowa starsze pliki.

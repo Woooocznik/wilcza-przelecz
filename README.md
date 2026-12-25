@@ -4,11 +4,14 @@
 
 [**Pobierz najnowszą wersję**](https://github.com/Woooocznik/wilcza-przelecz/releases/latest) · [Historia zmian](CHANGELOG.md) · [Zgłoś błąd](https://github.com/Woooocznik/wilcza-przelecz/issues/new)
 
-## 0.8.8 — Cena ruchu
+## 0.8.9 — Sztuka wojny
 
-Zanim ruszysz, sprawdź, kto zdąży zaatakować. W szyku czerwony obrys wskazuje pole w zasięgu szybszego przeciwnika. Przy ponownym szturmie na obozowisko mała rezerwa szuka bezpieczniejszego miejsca. Nadal możesz samodzielnie przesunąć każdą postać.
+Masz 6 PA. Po wejściu w błoto zostaną 3. Zwykły atak wciąż dosięgnie wroga, ale na „Za tarczą” zabraknie 1 PA. Wskaż pole, żeby to zobaczyć. Możesz też zacząć od techniki. Najedź na jej ikonę, a plansza pokaże, skąd użyjesz jej jeszcze w tej turze.
 
-Dobromir daje czas na przerwanie zapowiedzianej klątwy. Zwierzęta Radogosta zaczynają pościg po gwizdnięciu. Oszczep łatwiej trafia z bliska. Wskazówki uwzględniają koszt leczenia konkretnej osoby, ruch w pancerzu i już nałożone spowolnienie.
+- **O** przełącza na obejście, jeśli istnieje bezpieczniejsza droga w zasięgu. **F** pozwala przejść ostrożnie bez reakcji wrogów. Kliknięcie zatwierdza ruch.
+- **Z** otwiera wybór sąsiada dla najemnika z talentem **Zmiana warty**. Zamiana kosztuje 3 PA raz na turę. Partner zachowuje swoje PA i miejsce w kolejce.
+- **Rany** wpływają na celność, unik albo pierwszy krok. Pełne leczenie usuwa uraz.
+- **Śmierć dowódcy** może wywołać panikę wśród pobliskich wrogów. Wskaż przywódcę na planszy, by sprawdzić, ilu ludzi jest w zasięgu.
 
 ## Jak czytać kolejkę
 
@@ -52,9 +55,9 @@ Od **0.8.4** gra przy starcie sprawdza na GitHubie dostępność nowego wydania 
 
 Gra weryfikuje podpis opisu wydania i sumę kontrolną pliku. Na Macu instaluje nową aplikację obok obecnej i aktualizuje skrót „Zagraj w Wilczą Przełęcz”. Na Windows uruchamia instalator na koncie gracza i dodaje nowy skrót w menu Start. Dotyczy to także aktualizacji z ZIP. Aby pozostać przy wersji przenośnej, pobierz kolejny ZIP i rozpakuj go osobno.
 
-**Masz wersję od 0.8.4 do 0.8.7?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
+**Masz wersję od 0.8.4 do 0.8.8?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
 
-Gra wczytuje wyprawy i legendy od 0.8.3. Od pierwszego zapisu w 0.8.8 dalsza gra toczy się w osobnym pliku. Poprzednia wersja zachowuje stan sprzed aktualizacji. Późniejsze decyzje w obu kopiach nie łączą się. Przy konflikcie dwóch okien tej samej wersji wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
+Gra wczytuje wyprawy i legendy od 0.8.3. Od pierwszego zapisu w 0.8.9 dalsza gra toczy się w osobnym pliku. Poprzednia wersja zachowuje stan sprzed aktualizacji. Późniejsze decyzje w obu kopiach nie łączą się. Przy konflikcie dwóch okien tej samej wersji wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
 
 ## Zgłoszenie błędu
 
