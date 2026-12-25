@@ -1,5 +1,9 @@
 # Historia wydań
 
+## 0.8.11 — Słowo i czyn
+
+Droga przez ogień pokazuje utratę PŻ. Po bitwie widać, kto naprawdę walczył i komu pomógł. Przy ognisku liczą się obecni ludzie, zużyte zapasy i podjęte decyzje. Skróciliśmy opisy zleceń i sprzętu. Gra wczyta zapisy od 0.8.3 i zapisze dalszą grę osobno.
+
 ## 0.8.10 — W zwarciu
 
 Odejście ze zwarcia prowokuje atak okazyjny. Nawet chybiony cios zużywa reakcję. Zasada działa po obu stronach. Usunęliśmy Ostrożny ruch (F). Wskaż trasę, by poznać szansę trafienia. Poprawiliśmy podgląd PA, morale i działanie ran. Gra wczyta zapisy od 0.8.3.
