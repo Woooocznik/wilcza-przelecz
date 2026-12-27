@@ -4,11 +4,11 @@
 
 [**Pobierz najnowszą wersję**](https://github.com/Woooocznik/wilcza-przelecz/releases/latest) · [Historia zmian](CHANGELOG.md) · [Zgłoś błąd](https://github.com/Woooocznik/wilcza-przelecz/issues/new)
 
-## 0.8.11 — Słowo i czyn
+## 0.8.12 — Rzemiosło wojny
 
-Zanim wejdziesz w ogień, zobaczysz, ile zdrowia stracisz. Na skraju planszy sprawdzisz, czy zdołasz się ewakuować. Na zwiadzie i w bitwie łatwiej znaleźć cel zlecenia.
+Łucznik oznaczył twojego najemnika. Za chwilę ruszy kusznik. Zdążysz schować się za drzewami? Jeśli przerwiesz linię strzału, przeciwnik poszuka innego celu.
 
-Po walce raport odróżnia rezerwę od ludzi, którzy walczyli i zeszli z pola. Przy ognisku o ostatnim polowaniu opowiadają jego uczestnicy. Jeśli Milena zaproponuje ćwiczenia, zdecydujesz, czy warto zużyć bandaż. Kiedy zabraknie ludzi, wieczór wygląda inaczej.
+Na zwiadzie wskaż wroga. Jeśli może oddać broń przy kapitulacji, zobaczysz to przy jej nazwie. Odebrana broń ma 60% trwałości. Im więcej pancerza rozbijesz w walce, tym gorszy może być stan zdobytej zbroi. Na tablicy zleceń rzadziej wracają te same zadania.
 
 ## W zwarciu
 
@@ -63,9 +63,9 @@ Od **0.8.4** gra przy starcie sprawdza na GitHubie dostępność nowego wydania 
 
 Gra weryfikuje podpis opisu wydania i sumę kontrolną pliku. Na Macu instaluje nową aplikację obok obecnej i aktualizuje skrót „Zagraj w Wilczą Przełęcz”. Na Windows uruchamia instalator na koncie gracza i dodaje nowy skrót w menu Start. Dotyczy to także aktualizacji z ZIP. Aby pozostać przy wersji przenośnej, pobierz kolejny ZIP i rozpakuj go osobno.
 
-**Masz wersję od 0.8.4 do 0.8.10?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
+**Masz wersję od 0.8.4 do 0.8.11?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
 
-Gra wczytuje wyprawy i legendy od 0.8.3. Od pierwszego zapisu w 0.8.11 dalsza gra toczy się w osobnym pliku. Poprzednia wersja zachowuje stan sprzed aktualizacji. Późniejsze decyzje w obu kopiach nie łączą się. Przy konflikcie dwóch okien tej samej wersji wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
+Gra wczytuje wyprawy i legendy od 0.8.3. Od pierwszego zapisu w 0.8.12 dalsza gra toczy się w osobnym pliku. Poprzednia wersja zachowuje stan sprzed aktualizacji. Późniejsze decyzje w obu kopiach nie łączą się. Przy konflikcie dwóch okien tej samej wersji wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
 
 ## Zgłoszenie błędu
 

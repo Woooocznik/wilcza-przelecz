@@ -1,5 +1,9 @@
 # Historia wydań
 
+## 0.8.12 — Rzemiosło wojny
+
+Łucznik może oznaczyć cel dla kusznika, a tarczownik zepchnąć cię z brodu. Na zwiadzie sprawdzisz, co da się odebrać po kapitulacji. Stan zdobytych zbroi i tarcz zależy od walki. Na tablicy rzadziej wracają te same zlecenia. Gra wczyta zapisy od 0.8.3 i zapisze dalszą grę osobno.
+
 ## 0.8.11 — Słowo i czyn
 
 Droga przez ogień pokazuje utratę PŻ. Po bitwie widać, kto naprawdę walczył i komu pomógł. Przy ognisku liczą się obecni ludzie, zużyte zapasy i podjęte decyzje. Skróciliśmy opisy zleceń i sprzętu. Gra wczyta zapisy od 0.8.3 i zapisze dalszą grę osobno.
