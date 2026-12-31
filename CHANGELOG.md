@@ -1,5 +1,9 @@
 # Historia wydań
 
+## 0.8.13 — Lżejsza wyprawa
+
+Gra zajmuje mniej miejsca na dysku. Ilustracje zachowały rozdzielczość. Wersje 0.8.12 i 0.8.13 korzystają z tych samych zapisów. Masz wyprawę z wersji 0.8.3–0.8.11? Przed aktualizacją otwórz ją w 0.8.12 i wykonaj akcję, która zapisze postęp.
+
 ## 0.8.12 — Rzemiosło wojny
 
 Łucznik może oznaczyć cel dla kusznika, a tarczownik zepchnąć cię z brodu. Na zwiadzie sprawdzisz, co da się odebrać po kapitulacji. Stan zdobytych zbroi i tarcz zależy od walki. Na tablicy rzadziej wracają te same zlecenia. Gra wczyta zapisy od 0.8.3 i zapisze dalszą grę osobno.

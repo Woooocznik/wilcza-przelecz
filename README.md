@@ -4,7 +4,11 @@
 
 [**Pobierz najnowszą wersję**](https://github.com/Woooocznik/wilcza-przelecz/releases/latest) · [Historia zmian](CHANGELOG.md) · [Zgłoś błąd](https://github.com/Woooocznik/wilcza-przelecz/issues/new)
 
-## 0.8.12 — Rzemiosło wojny
+## 0.8.13 — Lżejsza wyprawa
+
+Instalator Windows zajmuje teraz **72,4 MB**, przenośny ZIP **81,4 MB**, a ZIP na Maca **110,1 MB**. Ilustracje zachowały rozdzielczość. Jeśli grasz w 0.8.12, możesz od razu kontynuować wyprawę. [Sprawdź, jak przenieść starsze zapisy](#zapisy).
+
+## Rzemiosło wojny
 
 Łucznik oznaczył twojego najemnika. Za chwilę ruszy kusznik. Zdążysz schować się za drzewami? Jeśli przerwiesz linię strzału, przeciwnik poszuka innego celu.
 
@@ -63,9 +67,13 @@ Od **0.8.4** gra przy starcie sprawdza na GitHubie dostępność nowego wydania 
 
 Gra weryfikuje podpis opisu wydania i sumę kontrolną pliku. Na Macu instaluje nową aplikację obok obecnej i aktualizuje skrót „Zagraj w Wilczą Przełęcz”. Na Windows uruchamia instalator na koncie gracza i dodaje nowy skrót w menu Start. Dotyczy to także aktualizacji z ZIP. Aby pozostać przy wersji przenośnej, pobierz kolejny ZIP i rozpakuj go osobno.
 
-**Masz wersję od 0.8.4 do 0.8.11?** Uruchom grę i zatwierdź aktualizację. Jeśli masz 0.8.3 lub starsze wydanie, pobierz aktualną wersję ręcznie.
+## Zapisy
 
-Gra wczytuje wyprawy i legendy od 0.8.3. Od pierwszego zapisu w 0.8.12 dalsza gra toczy się w osobnym pliku. Poprzednia wersja zachowuje stan sprzed aktualizacji. Późniejsze decyzje w obu kopiach nie łączą się. Przy konflikcie dwóch okien tej samej wersji wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
+Wersje 0.8.12 i 0.8.13 korzystają z tych samych plików. Zakończ grę przed otwarciem drugiej wersji. Na dysku pozostaje kopia awaryjna ostatniego zapisu.
+
+**Wyprawy z 0.8.3–0.8.11** otwórz najpierw w [wersji 0.8.12](https://github.com/Woooocznik/wilcza-przelecz/releases/tag/v0.8.12). Odłóż proponowaną aktualizację, wczytaj każdą wyprawę, którą chcesz zachować, i wykonaj akcję zapisującą postęp. Sprawdź, czy po ponownym uruchomieniu 0.8.12 gra pokazuje ostatnią akcję. Teraz możesz przejść na 0.8.13. Starsze pliki pozostaną na dysku.
+
+Przy konflikcie dwóch okien tej samej wersji wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
 
 ## Zgłoszenie błędu
 
