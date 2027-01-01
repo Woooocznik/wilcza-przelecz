@@ -1,5 +1,9 @@
 # Historia wydań
 
+## 0.8.14 — Kto utrzyma bród?
+
+Na zwiadzie kliknij wroga, by sprawdzić, dokąd sięgnie po ruchu. Przy brodzie uważaj na drwala i przewoźnika. Po porażce porównasz rezerwę z ocalałymi wrogami. Po zwycięstwie wypróbujesz ostatnie trofeum we własnym szyku. Możesz kontynuować zapisy z 0.8.12 i 0.8.13.
+
 ## 0.8.13 — Lżejsza wyprawa
 
 Gra zajmuje mniej miejsca na dysku. Ilustracje zachowały rozdzielczość. Wersje 0.8.12 i 0.8.13 korzystają z tych samych zapisów. Masz wyprawę z wersji 0.8.3–0.8.11? Przed aktualizacją otwórz ją w 0.8.12 i wykonaj akcję, która zapisze postęp.

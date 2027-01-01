@@ -4,9 +4,16 @@
 
 [**Pobierz najnowszą wersję**](https://github.com/Woooocznik/wilcza-przelecz/releases/latest) · [Historia zmian](CHANGELOG.md) · [Zgłoś błąd](https://github.com/Woooocznik/wilcza-przelecz/issues/new)
 
-## 0.8.13 — Lżejsza wyprawa
+## 0.8.14 — Kto utrzyma bród?
 
-Instalator Windows zajmuje teraz **72,4 MB**, przenośny ZIP **81,4 MB**, a ZIP na Maca **110,1 MB**. Ilustracje zachowały rozdzielczość. Jeśli grasz w 0.8.12, możesz od razu kontynuować wyprawę. [Sprawdź, jak przenieść starsze zapisy](#zapisy).
+Drwal może ściągnąć twojego człowieka z brzegu prosto między wrogów. Na zwiadzie kliknij drwala, a potem wskaż pole, na którym chcesz stanąć. Czerwona strzałka pokaże, dokąd przyciągnie cię Hak.
+
+- **Przed walką** sprawdź, kto ruszy pierwszy. Przeciągnij ludzi na inne pola startowe.
+- **Podczas walki** naciśnij **U** przed pierwszą akcją, żeby zamienić kolejność dwóch swoich ludzi w kolejce. Muszą mieć tury jedna po drugiej. Taki rozkaz możesz wydać raz na rundę. Klawisz **L** pozwala się przyczaić za 2 PA.
+- **Po porażce** sprawdź, kto jest gotowy do walki i ilu przeciwników zostało. Czasem lepiej ocalić rezerwę na jutro.
+- **Po zwycięskiej wyprawie** wybierz w Kronice, kto wypróbuje ostatnie trofeum. Możesz zmienić skład i powtórzyć walkę bez ryzyka dla zapisu.
+
+Windows x64 • instalator **70,4 MB** lub ZIP **79,5 MB**. Mac • ZIP **108,2 MB**. [Jak przenieść starsze zapisy](#zapisy)
 
 ## Rzemiosło wojny
 
@@ -69,9 +76,9 @@ Gra weryfikuje podpis opisu wydania i sumę kontrolną pliku. Na Macu instaluje 
 
 ## Zapisy
 
-Wersje 0.8.12 i 0.8.13 korzystają z tych samych plików. Zakończ grę przed otwarciem drugiej wersji. Na dysku pozostaje kopia awaryjna ostatniego zapisu.
+W 0.8.14 wczytasz wyprawy z 0.8.12 i 0.8.13. Te wersje korzystają z tych samych plików. Zakończ poprzednią grę przed aktualizacją. Po zapisaniu postępów w 0.8.14 kontynuuj w nowej wersji. Na dysku pozostaje kopia awaryjna ostatniego zapisu.
 
-**Wyprawy z 0.8.3–0.8.11** otwórz najpierw w [wersji 0.8.12](https://github.com/Woooocznik/wilcza-przelecz/releases/tag/v0.8.12). Odłóż proponowaną aktualizację, wczytaj każdą wyprawę, którą chcesz zachować, i wykonaj akcję zapisującą postęp. Sprawdź, czy po ponownym uruchomieniu 0.8.12 gra pokazuje ostatnią akcję. Teraz możesz przejść na 0.8.13. Starsze pliki pozostaną na dysku.
+**Wyprawy z 0.8.3–0.8.11** otwórz najpierw w [wersji 0.8.12](https://github.com/Woooocznik/wilcza-przelecz/releases/tag/v0.8.12). Odłóż proponowaną aktualizację, wczytaj każdą wyprawę, którą chcesz zachować, i wykonaj akcję zapisującą postęp. Sprawdź, czy po ponownym uruchomieniu 0.8.12 gra pokazuje ostatnią akcję. Teraz możesz przejść na 0.8.14. Starsze pliki pozostaną na dysku.
 
 Przy konflikcie dwóch okien tej samej wersji wybierz **Wczytaj zapis z dysku**. W niezapisanym oknie stracisz ostatnią akcję.
 
